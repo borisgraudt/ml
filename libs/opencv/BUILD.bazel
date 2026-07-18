@@ -1,0 +1,10 @@
+package(default_visibility = ["//visibility:private"])
+
+alias(
+    name = "opencv",
+    actual = "@opencv//:opencv",
+    visibility = [
+        "//camera:__pkg__",
+        "//libs:__subpackages__",
+    ],
+)
